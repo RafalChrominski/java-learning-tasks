@@ -5,6 +5,7 @@ A collection of console applications and programming exercises written in Java. 
 ## Exercises
 
 * **[Dice Roller](./dice-roller)** – A console-based two-dice rolling simulator with a text interface (`roll`, `show`, `exit`) and roll history stored in a 2D array.
+* **[Tic-Tac-Toe](./tic-tac-toe)** – A two-player console Tic-Tac-Toe game with random starting player selection, move validation, and win/draw detection.
 
 *(More exercises coming soon!)*
 
