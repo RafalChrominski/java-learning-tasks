@@ -10,6 +10,7 @@ A collection of console applications and programming exercises written in Java. 
 * **[Alternating Char Array Merger](./char-array-merger)** – Merges two `char` arrays by alternating their elements, supporting arrays of both equal and different lengths.
 * **[Random Date Generator](./random-date-generator)** – Generates a random valid calendar date for a given year, accurately handling leap years and varying month lengths.
 * **[Concentric Rings Matrix](./recursion-exercises/concentric-rings)** – Recursively fills a 2D array with concentric rings of increasing numbers and displays the pattern in the console.
+* **[Balanced Parentheses Checker](./recursion-exercises/balanced-parentheses)** – Recursively validates whether a sequence of parentheses in a `char` array is properly balanced.
 
 *(More exercises coming soon!)*
 
