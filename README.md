@@ -9,7 +9,7 @@ A collection of console applications and programming exercises written in Java. 
 * **[Unique Student IDs](./unique-student-ids)** – Generates an array of unique random student IDs, sorts them in ascending order, and prints greetings using static methods.
 * **[Alternating Char Array Merger](./char-array-merger)** – Merges two `char` arrays by alternating their elements, supporting arrays of both equal and different lengths.
 * **[Random Date Generator](./random-date-generator)** – Generates a random valid calendar date for a given year, accurately handling leap years and varying month lengths.
-* **[Concentric Rings Matrix](./concentric-rings)** – Recursively fills a 2D array with concentric rings of increasing numbers and displays the pattern in the console.
+* **[Concentric Rings Matrix](./recursion-exercises/concentric-rings)** – Recursively fills a 2D array with concentric rings of increasing numbers and displays the pattern in the console.
 
 *(More exercises coming soon!)*
 
