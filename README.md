@@ -11,6 +11,7 @@ A collection of console applications and programming exercises written in Java. 
 * **[Random Date Generator](./random-date-generator)** – Generates a random valid calendar date for a given year, accurately handling leap years and varying month lengths.
 * **[Concentric Rings Matrix](./recursion-exercises/concentric-rings)** – Recursively fills a 2D array with concentric rings of increasing numbers and displays the pattern in the console.
 * **[Balanced Parentheses Checker](./recursion-exercises/balanced-parentheses)** – Recursively validates whether a sequence of parentheses in a `char` array is properly balanced.
+* **[Adjacent Duplicate Remover](./recursion-exercises/adjacent-duplicate-remover)** – Recursively removes consecutive duplicate elements from an integer array and returns a new array.
 
 *(More exercises coming soon!)*
 
